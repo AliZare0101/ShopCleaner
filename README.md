@@ -1,32 +1,33 @@
-ShopCleaner 🛒 | تمیزکننده محصولات
+ShopCleaner 🛒
+English Version
 
-ShopCleaner یک برنامه ساده پایتون است برای cleaning & filtering store products.
-با استفاده از توابع پایتون مثل map, filter, all و any، داده‌های محصولات رو پردازش می‌کنه و گزارش سریع می‌ده.
+ShopCleaner is a simple Python program to clean and filter store products.
+It uses Python functions like map, filter, all, and any to process product data.
 
-✨ ویژگی‌ها | Features
+Features ✨
 
-پاکسازی خودکار نام محصولات 📝 / Auto clean product names
+Clean product names automatically
 
-فیلتر محصولات نامعتبر (قیمت منفی، موجودی صفر) ❌ / Filter invalid products
+Filter out invalid products (e.g., negative price, zero stock)
 
-بررسی اینکه آیا همه محصولات قیمت معتبر دارند 💰 / Check all products have valid price
+Check if all products have a valid price
 
-بررسی اینکه آیا حداقل یک محصول تخفیف دارد 🎉 / Check if any product has discount
+Check if any product has a discount
 
-منوی تعاملی برای مشاهده و انتخاب گزینه‌ها 🎛️ / Interactive menu
+Interactive menu for users to explore data
 
-🖥️ نحوه استفاده | How to Use
+How to Use 🖥️
 
-اجرا کن shop_cleaner.py / Run shop_cleaner.py
+Run shop_cleaner.py
 
-گزینه‌ها رو از منو انتخاب کن:
+Choose options from the menu:
 
-1: نمایش همه محصولات / Show all products
+1: Show all products
 
-2: نمایش محصولات معتبر / Show valid products
+2: Show valid products
 
-3: بررسی قیمت محصولات / Check all products have valid price
+3: Check if all products have a valid price
 
-4: بررسی تخفیف محصولات / Check if any product has discount
+4: Check if any product has a discount
 
-ادامه بده یا خارج شو / Continue or exit
+Repeat or exitContinue or exit
